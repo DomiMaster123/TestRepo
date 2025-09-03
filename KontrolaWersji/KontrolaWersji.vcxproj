@@ -124,6 +124,10 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="KontrolaWersji.cpp" />
+    <ClCompile Include="Nowa.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Nowa.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
